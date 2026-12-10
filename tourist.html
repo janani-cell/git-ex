@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DreamTrips - Travel Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f0faff;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #064663;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav h2 {
+            color: white;
+            margin: 0 0 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Home */
+        .home {
+            background: linear-gradient(120deg, #00b4db, #0083b0);
+            color: white;
+            text-align: center;
+            padding: 75px 15px;
+        }
+
+        .home h1 {
+            font-size: 38px;
+        }
+
+        .home p {
+            font-size: 18px;
+        }
+
+        .btn {
+            background-color: white;
+            color: #064663;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        /* Destinations */
+        .places {
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #cccccc;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #064663;
+        }
+
+        /* About */
+        .about {
+            background-color: #dff6ff;
+            text-align: center;
+            padding: 35px;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer {
+            background-color: #064663;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .home h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>🌍 DreamTrips</h2>
+        <a href="#home">Home</a>
+        <a href="#places">Places</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <div class="home" id="home">
+        <h1>Explore The World!</h1>
+        <p>Travel more, worry less and create beautiful memories.</p>
+        <a href="#places" class="btn">Explore Now</a>
+    </div>
+
+    <!-- Destinations -->
+    <div class="places" id="places">
+        <h2>Popular Destinations</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=500" alt="Paris">
+                <h3>Paris</h3>
+                <p>Discover the beauty of the Eiffel Tower.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=500" alt="New York">
+                <h3>New York</h3>
+                <p>Experience the exciting city life.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=500" alt="Bali">
+                <h3>Bali</h3>
+                <p>Enjoy beautiful beaches and nature.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- About -->
+    <div class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            DreamTrips helps people explore beautiful places
+            around the world. Our goal is to make travelling
+            simple, enjoyable and memorable.
+        </p>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: dreamtrips@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Location: Vijayawada, India</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 DreamTrips | Travel & Tourism</p>
+    </footer>
+
+</body>
+</html>
